@@ -6,6 +6,17 @@ keep_vars = true
 [observability]
 enabled = true
 
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
+persist = true
+
 [[d1_databases]]
 binding = "db"
 database_id = "e4f3b5d8-6fe1-4d2c-9932-e39bae51e017"
