@@ -6,18 +6,17 @@ keep_vars = true
 [observability]
 enabled = true
 
-#[[d1_databases]]
-#binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+[[d1_databases]]
+binding = "db"
+database_id = "e4f3b5d8-6fe1-4d2c-9932-e39bae51e017"
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "e6fcf732aa90450eb5dd4ae28f689a50"
 
-#[[r2_buckets]]
-#binding = "r2"			# R2 binding name; do not change
-#bucket_name = ""		# R2 bucket name
+[[r2_buckets]]
+binding = "r2"
+bucket_name = "cloud-mail-r2"
 
 #[[send_email]]
 #name = "email"			# Cloudflare Email Sending; used first if configured
